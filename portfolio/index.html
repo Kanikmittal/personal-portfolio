@@ -1,0 +1,229 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        *{
+            margin:0;
+            padding:0;
+        }
+        body{
+            background-color:black;
+            color:white;
+        }
+        nav{
+            display:flex;
+            justify-content:space-around;
+            align-items: center;
+            height: 90px;
+            background-color:darkblue;
+        }
+        nav ul{
+            display: flex;
+            justify-content: center;
+        }
+        nav ul li{
+            list-style: none;
+            margin:0 23px;
+        }
+        nav ul li a{
+            text-decoration: none;
+            color: white;
+        }
+        nav ul li a:hover{
+            color:purple;
+        }
+        
+        .left{
+            font-size: 1.5rem;
+        }
+        .firstsection{
+            display: flex;
+            justify-content: space-around;
+            margin: 120px 0;
+        }
+        .firstsection >div{
+            width: 30%;
+        }
+        .leftsection{
+            font-style: italic;
+            font-size: 2rem;
+            margin:30px 0;
+        }
+        img{
+            width:60%;
+            margin:50px 0;
+            object-fit: cover;
+            height: 300px;
+        }
+        .purple{
+            color:blue;
+        }
+        #element{
+            color:blue;
+        }
+        .secondsection{
+            max-width:80vw;
+            margin:100px 0;
+            
+        }
+        .techskill{
+            margin: 50px 0;
+            font-style: italic;
+            display: flex;
+            justify-content: space-around;
+        }
+        .techcontent{
+            margin:30px 0;
+            font-style: italic;
+            display: flex;
+            justify-content: right;
+        }
+        .softskill{
+            margin: 80px 0;
+            font-style: italic;
+            display: flex;
+            justify-content: space-around;
+        }
+        .softskillcontent{
+            margin: 30px 0;
+            font-style: italic;
+            display: flex;
+            justify-content: right;
+        }
+        .header{
+            margin: 20px;
+            display: flex;
+            font-size: 50px;
+            justify-content: space-around;
+            text-decoration: underline;
+            
+        }
+        .cer1{
+            height: fit-content;
+            width:300px;
+            display: flexbox;
+        }
+        .cer1content{
+            margin: 30px 0;
+            display: flex;
+            justify-content: right;
+            font-style: italic;
+            
+        }
+        .cer2{
+            height: fit-content;
+            width: 300px;
+        }
+        .items{
+            display: flex;
+            align-items: center;
+            gap: 20px;
+        }
+        .cer3{
+            height: fit-content;
+            width:300px;
+        }
+        .more-cer{
+            margin:100px;
+            text-align: center;
+            font-style: italic;
+            font-size: 20px;
+        
+        }
+        footer{
+            background-color: darkblue;
+            height: 180px;
+        }
+        .footer{
+           
+            display: flex;
+            padding: 23px 122px;
+            justify-content: space-evenly;
+            
+        }
+        .f2 ul li{
+            list-style: none;
+            display: flex;
+        }
+        .nav-link.active{
+            color: blueviolet;
+            font-weight: bold;
+        }
+       
+    </style>
+</head>
+<body>
+    <header>
+        <nav>
+            <div class="left">Kanika Portfolio </div>
+            <div class="right">
+                <ul>
+                    <li><a href="#home" class="nav-link">HOME</a></li>
+                    <li><a href="#skills" class="nav-link">SKILLS</a></li>
+                    <li><a href="#certificates" class="nav-link">CERTIFICATES</a></li>
+                    
+                    <li><a href="#contact-me" class="nav-link">CONTACT ME</a></li>
+                </ul>
+            </div>
+        </nav>
+    </header>
+    <main>
+        <section id="home"class="firstsection">
+            <div class="leftsection">Hii,My Name is<span class="purple" >Kanika Mittal</span><div> I am passionate about </div>
+        <span id="element"></span></div>
+            <div class="rightsection"><img src="image.jpeg"></div>
+
+        </section>
+        <hr>
+        <section id="skills" class="secondsection"><h1 class="header">SKILLS</h1>
+        <div class="techskill"><span class="purple"><h3>TECHNICAL SKILLS</h3></span>HTML,CSS,JavaScript,Python,React.js,Node.js,Streamlit,Bootstrap</div>
+        <div class="techcontent">-->I am Profficient in a wide range of technical and programming languages including <br>this all languages as i mention .I have experience building web applications,<br>interative projects working with both Frontend and Backend<br> functionalities.</div>
+        <div class="softskill"><span class="purple"><h3>SOFT SKILLS</h3></span>Communication,Problem-Solving,Time-Management,Adaptability,Collaboration</div>
+        <div class="softskillcontent">-->I have a strong communication and problem-solving skills abilities,which help me <br>work effectively both independetly and in team. I am adaptable,eager<br> to learn new technologies,and open to feedback,allowing me to continuously improve<br> and take on new challenges.My time management and organizational skills ensure that i stay focused <br>on meeting project deadlines while maintaining attention to detail and delivering<br> high quality work.</div>
+        </section>
+        <hr>
+        <section id="certificates" class="thirdsection">
+            <h1 class="header">CERTIFICATES</h1>
+            <div class="items">
+           <img class="cer1" src="certificate4.jpeg">
+            <div class="cer1content">=>Frontend development-Simplelearn skillsUp<br> (August 2025)<br> Completed a course intro to frontend development from<br> simplelearn skillsUp,gaining<br> knowledge of key concepts (HTML,CSS ,JavaScript,React.Js.)</div>
+            <img class="cer2" src="certificate2.jpeg">
+            <div class="cer2content">=>Technology Job Simulation-Deloitte<br>(september 2025)<br>Successfully completed a technology job <br>simulation program by deloitte,gainng pratical experience in <br>real-world tech tasks,problem-solving,and workplace<br>scenarios.</div>
+            <img class="cer3" src="certificate3.jpeg">
+            <div class="cer3content">=>Full stack web development-Udemy<br>(August 2025)<br>Completed an in depth Full stack web development<br>course on udemy,where<br> i learned to dynamic web applications using Frontend and backend<br> technologies and gain experience.</div></div>
+            <p class="more-cer">Along with these,I've completed several other courses to enhance my skills and knowledge</p>
+            
+        </section>
+        <section id="contact-me" class="fourthsection"></section>
+        <footer>
+        <div class="footer">
+        
+        <div class="f1"><h3>Kanika Developer Portfolio</h3>
+        </div>
+        <div class="f2">
+            <ul>
+           <li>https://github.com/Kanikamittal</li>
+        <li>https://www.linkedin.com/in/kanika-mittal-23a374291</li>
+        <li>Kanikamittal6395@gmail.com</li>
+    </ul>
+            </div>
+        </div>
+        
+        
+        </footer>
+    </main>
+    <script src="https://unpkg.com/typed.js@2.1.0/dist/typed.umd.js"></script>
+  <script>
+    var typed = new Typed('#element', {
+      strings: ['full stack developer', 'content creation','Music ','Web Designing'],
+      typeSpeed: 50,
+    });
+  </script>
+  <script src="script.js"></script>
+</body>
+    
+</body>
+</html>
